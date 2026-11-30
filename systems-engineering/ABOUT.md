@@ -4,6 +4,9 @@
 ca 33% machen BSDS fragen aus. 
 Fragen die genau wie in BSDS gestellt werden.
 
+*WICHTIG*: Alle bsds fragen liegen in ./origin/WDS125 - Systems Engineering (BäM)/bsds_all.md
+Das sind alle die in der klausur dran kommen können!
+
 ## Klausurrelevanz
 
 - folgende LE sind für die Klausur relevant: LE 2, LE 3, LE 4, LE 7, LE 8, LE 9.
